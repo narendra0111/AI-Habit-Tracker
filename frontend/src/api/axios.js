@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://ai-habit-tracker-production-4be0.up.railway.app/api",
+  baseURL: "https://ai-habit-tracker-backend-hpw5.onrender.com/api",
 });
 
 api.interceptors.request.use((config) => {
